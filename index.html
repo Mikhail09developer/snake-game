@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snake Game</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #111; 
+      color: white;
+      font-family: Arial, sans-serif;
+      flex-direction: column;
+    }
+
+    canvas {
+      background: black;
+      border: 3px solid #00ffcc;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    .controls {
+      margin-top: 15px;
+      display: flex;
+      gap: 15px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    /* Start button style */
+    .start-btn {
+      background: #44ff44;
+      color: black;
+    }
+    .start-btn:hover {
+      background: #22dd22;
+    }
+
+    /* Pause button style */
+    .pause-btn {
+      background: #00ffcc;
+      color: black;
+    }
+    .pause-btn:hover {
+      background: #00ffaa;
+    }
+
+    /* Restart button style */
+    .restart-btn {
+      background: #ff4444;
+      color: white;
+    }
+    .restart-btn:hover {
+      background: #ff2222;
+    }
+  </style>
+</head>
+<body>
+  <h1>🐍 Snake Game</h1>
+  <h2 id="score">Score: 0 | High Score: 0</h2>
+  <canvas id="game" width="400" height="400"></canvas>
+
+  <!-- ✅ Start, Pause and Restart buttons -->
+  <div class="controls">
+    <button class="start-btn" onclick="startGame()">▶ Start</button>
+    <button class="pause-btn" onclick="pauseGame()">⏸ Pause</button>
+    <button class="restart-btn" onclick="restartGame()">🔄 Restart</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
